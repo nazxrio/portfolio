@@ -17,7 +17,7 @@ mark {
     }
 
     p {
-        @apply leading-7 tracking-tight text-slate-600;
+        @apply leading-9 tracking-tight text-slate-600;
     }
 
     a {
