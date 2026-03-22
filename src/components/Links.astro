@@ -1,0 +1,45 @@
+---
+const links = [
+    {
+        name: 'GitHub',
+        url: 'https://github.com/kmiloggg'
+    },
+    {
+        name: 'X / Twitter',
+        url: 'https://x.com/kmiloggg'
+    }
+];
+---
+
+<div id="links">
+    {
+        links.map(link => (
+            <a href={link.url} target="_blank" rel="noopener noreferrer">
+                <span>{link.name}</span>
+            </a>
+        ))
+    }
+</div>
+
+<style>
+	#links {
+		display: flex;
+		gap: 16px;
+		a {
+			text-decoration: underline;
+			color: #4b5563;
+			font-size: 16px;
+			transition: color 0.2s;
+		}
+	}
+
+	#links a:hover {
+		color: #111827;
+	}
+
+    @media screen and (max-width: 768px) {
+        #links {
+            flex-wrap: wrap;
+        }
+    }
+</style>
