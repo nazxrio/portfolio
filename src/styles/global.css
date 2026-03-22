@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
+@import "tailwindcss";
+
+html,
+body {
+    font-family: 'Geist Mono', monospace;
+}
+
+mark {
+    background-color: rgba(120, 219, 255, 0.2);
+    font-weight: medium;
+}
+
+@layer base {
+    h1, h2, h3, h4, h5, h6 {
+        @apply text-balance font-medium;
+    }
+
+    p {
+        @apply leading-7 tracking-tight text-slate-600;
+    }
+
+    a {
+        @apply underline;
+    }
+}
